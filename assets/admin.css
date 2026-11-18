@@ -1,0 +1,40 @@
+/**
+ * SMCstylus Woo Product Tab Manager – admin styles for the Product Tabs screen.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   GPL-2.0-or-later, see the LICENSE file
+ * @link      https://github.com/smcstylus/wp-plugin-woo-product-tab-manager
+ */
+
+.smcstylus-wptm-admin { max-width: 1280px; }
+.smc-wptm-header { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; margin:22px 0 18px; }
+.smc-wptm-header h1 { margin-bottom:4px; }
+.smc-wptm-header p { margin-top:0; color:#646970; }
+.smc-wptm-card { background:#fff; border:1px solid #dcdcde; border-radius:8px; padding:20px; margin:18px 0; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+.smc-wptm-table th, .smc-wptm-table td { vertical-align:middle; }
+.smc-wptm-drag { width:34px; text-align:center !important; color:#787c82; cursor:move; }
+.smc-wptm-drag .dashicons { vertical-align:middle; }
+.smc-wptm-sortable tr.ui-sortable-helper { box-shadow:0 3px 12px rgba(0,0,0,.18); background:#fff; }
+.smc-wptm-status { display:inline-block; border-radius:999px; padding:3px 9px; font-size:12px; font-weight:600; }
+.smc-wptm-status--active { background:#e7f6ec; color:#146c2e; }
+.smc-wptm-status--inactive { background:#f0f0f1; color:#646970; }
+.smc-wptm-actions { white-space:nowrap; }
+.smc-wptm-actions .smc-wptm-delete { color:#b32d2e; }
+.smc-wptm-help { color:#646970; background:#f6f7f7; border-left:4px solid #2271b1; padding:12px 15px; }
+.smc-wptm-grid { display:grid; grid-template-columns:minmax(0, 1.1fr) minmax(320px, .9fr); gap:18px; }
+.smc-wptm-grid .smc-wptm-card { margin-bottom:0; }
+.smc-wptm-card h2 { margin-top:0; font-size:17px; }
+.smc-wptm-language-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:18px; }
+.smc-wptm-language-panel { background:#f6f7f7; border:1px solid #dcdcde; border-radius:6px; padding:15px; }
+.smc-wptm-language-panel h3 { margin-top:0; }
+.smc-wptm-language-panel label strong { display:block; margin-bottom:6px; }
+.smc-wptm-condition-row { display:grid; grid-template-columns:1fr 1fr 1.3fr auto; gap:7px; margin-top:9px; align-items:center; }
+.smc-wptm-condition-row select, .smc-wptm-condition-row input { width:100%; }
+.smc-wptm-remove-condition { font-size:20px; line-height:1; text-decoration:none; }
+.smc-wptm-tab-icon { margin-right:.35em; }
+.smc-wptm-icon-preview { display:inline-block; min-width:24px; margin-left:8px; font-size:18px; vertical-align:middle; }
+.smc-wptm-mode-help { margin-top:10px; padding:10px 12px; background:#f6f7f7; border-left:3px solid #2271b1; color:#50575e; }
+.smc-wptm-mode-help p { margin:0; }
+.smc-wptm-builtin-row, .smc-wptm-template-row, .smc-wptm-widget-row { display:none; }
+@media (max-width: 900px) { .smc-wptm-grid { grid-template-columns:1fr; } .smc-wptm-condition-row { grid-template-columns:1fr 1fr; } .smc-wptm-condition-row input { grid-column:1 / -1; } }

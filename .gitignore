@@ -1,0 +1,16 @@
+vendor/
+node_modules/
+*.zip
+*.tar.gz
+.phpunit.result.cache
+phpstan.neon
+.env
+.env.*
+!.env.example
+test-results/
+.DS_Store
+
+# project-continuity:start
+# Local drafts are never project history.
+.ai/*.draft.md
+# project-continuity:end

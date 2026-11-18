@@ -1,0 +1,17 @@
+/**
+ * SMCstylus Woo Product Tab Manager – storefront styles for the tab icons.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   GPL-2.0-or-later, see the LICENSE file
+ * @link      https://github.com/smcstylus/wp-plugin-woo-product-tab-manager
+ */
+
+.smc-wptm-tab-icon {
+	margin-right: .35em;
+}
+
+[dir="rtl"] .smc-wptm-tab-icon {
+	margin-right: 0;
+	margin-left: .35em;
+}

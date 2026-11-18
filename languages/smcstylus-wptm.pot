@@ -1,0 +1,420 @@
+# Copyright (C) 2026 Mihai Calin Simion
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMCstylus WOO Product Tab Manager 1.4.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-woo-product-tab-manager\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T11:00:08+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smcstylus-wptm\n"
+
+#. Plugin Name of the plugin
+#: smcstylus-woo-product-tab-manager.php
+msgid "SMCstylus WOO Product Tab Manager"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smcstylus-woo-product-tab-manager.php
+msgid "https://github.com/smcstylus/wp-plugin-woo-product-tab-manager"
+msgstr ""
+
+#. Description of the plugin
+#: smcstylus-woo-product-tab-manager.php
+msgid "Secure, fast and multilingual WooCommerce product tab management for WordPress, with reusable templates and display conditions."
+msgstr ""
+
+#. Author of the plugin
+#: smcstylus-woo-product-tab-manager.php
+msgid "Mihai Calin Simion"
+msgstr ""
+
+#. Author URI of the plugin
+#: smcstylus-woo-product-tab-manager.php
+msgid "https://smcstylus.com"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:38
+#: admin/class-smcstylus-wptm-admin.php:39
+#: admin/class-smcstylus-wptm-admin.php:76
+msgid "Product Tabs"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:59
+#: admin/class-smcstylus-wptm-admin.php:372
+msgid "You do not have permission to manage product tabs."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:77
+msgid "Manage the tabs displayed on WooCommerce product pages. Drag rows to change their order."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:79
+msgid "Add New Tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:87
+msgid "Tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:87
+msgid "Mode"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:87
+msgid "Conditions"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:87
+#: admin/class-smcstylus-wptm-admin.php:154
+msgid "Status"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:87
+msgid "Actions"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:95
+msgid "Drag to reorder"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:107
+#: admin/class-smcstylus-wptm-admin.php:154
+msgid "Active"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:107
+#: admin/class-smcstylus-wptm-admin.php:154
+msgid "Inactive"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:108
+msgid "Edit"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:108
+msgid "Deactivate"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:108
+msgid "Activate"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:112
+msgid "Delete this product tab?"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:112
+msgid "Delete"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:117
+msgid "Save Order"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:120
+msgid "Template contract"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:120
+msgid "Theme templates use the $product, $smc_product_tab, $smc_product_tab_translation and $smc_product_tab_language variables."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:128
+msgid "Product tab not found."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:142
+msgid "Back to Product Tabs"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:143
+msgid "Edit Product Tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:143
+msgid "Add Product Tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:150
+msgid "Tab settings"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:152
+msgid "Internal slug"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:152
+msgid "Used internally. Use lowercase letters, numbers and hyphens."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:153
+msgid "Order"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:155
+msgid "Icon CSS classes"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:155
+msgid "Choose any icon from an icon library loaded by the active theme, for example Bootstrap Icons (bi bi-book), Font Awesome (fa-solid fa-book) or Remix Icon (ri-mail-send-line). The preview depends on that library being loaded in admin."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+msgid "Render mode"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+#: admin/class-smcstylus-wptm-admin.php:439
+msgid "Text content"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+#: admin/class-smcstylus-wptm-admin.php:439
+msgid "Theme template"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+#: admin/class-smcstylus-wptm-admin.php:439
+msgid "Shortcode"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+#: admin/class-smcstylus-wptm-admin.php:439
+msgid "WooCommerce built-in"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+msgid "Text: write the tab content separately for every active language."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+msgid "Theme template: choose a smc-product-tab-*.php file. The template receives the product and current tab data."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+msgid "Shortcode: enter a shortcode in the language content field, for example a contact form or gallery shortcode."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:156
+msgid "WooCommerce built-in: select one native WooCommerce tab below. No PHP callback is entered here."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:157
+msgid "WooCommerce tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:157
+msgid "Select a native tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:161
+msgid "Supported native tabs are Description, Additional information and Reviews. Their callbacks remain controlled by WooCommerce."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:162
+msgid "Template file"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:162
+msgid "Select a template"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:166
+msgid "Only smc-product-tab-*.php files inside the active theme or this plugin are allowed."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:167
+msgid "Widget area (optional)"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:167
+msgid "No widget area"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:171
+msgid "Appends the active widgets registered in this area by the theme or plugins. This option is used with Text content."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:175
+msgid "Display conditions"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:176
+msgid "Leave the rules empty to display the tab whenever it has renderable content."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:177
+msgid "Attribute rules: write the attribute name for \"exists\" and \"does not exist\", or name=text for \"contains\" (the attribute whose values contain the text)."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:178
+msgid "All rules must match"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:178
+msgid "Any rule may match"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:186
+msgid "Add condition"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:190
+msgid "Localized tab content"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:195
+msgid "Tab title"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:195
+msgid "Content"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:195
+msgid "Use this editor for normal text. WordPress content filters also process compatible theme and plugin shortcodes."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:195
+msgid "This render mode gets its content from WooCommerce or the selected template."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:197
+msgid "Save Product Tab"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:217
+msgid "Value, slug or comma-separated list"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:217
+msgid "Remove condition"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:445
+msgid "Description"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:446
+msgid "Additional information"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:447
+msgid "Reviews"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:458
+msgid "Always"
+msgstr ""
+
+#. translators: 1: number of rules, 2: \"any\" or \"all\"
+#: admin/class-smcstylus-wptm-admin.php:461
+#, php-format
+msgid "%1$d rule (%2$s)"
+msgid_plural "%1$d rules (%2$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of rules, 2: \"any\" or \"all\"
+#: admin/class-smcstylus-wptm-admin.php:461
+msgid "any"
+msgstr ""
+
+#. translators: 1: number of rules, 2: \"any\" or \"all\"
+#: admin/class-smcstylus-wptm-admin.php:461
+msgid "all"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "is"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "is not"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "is one of / includes"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "does not include"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "contains"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "exists"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:465
+msgid "does not exist"
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "Product tab saved."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "Product tab deleted."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "That internal slug is already in use."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "Please provide a valid internal slug."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "The product tab could not be saved."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "That product tab no longer exists."
+msgstr ""
+
+#: admin/class-smcstylus-wptm-admin.php:473
+msgid "Built-in tabs cannot be deleted."
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:24
+msgid "Language"
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:25
+msgid "Product ID"
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:26
+msgid "SKU / EAN"
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:27
+msgid "Product type"
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:28
+msgid "Product category slug"
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:29
+msgid "Product tag slug"
+msgstr ""
+
+#: includes/class-smcstylus-wptm-conditions.php:30
+msgid "Product attribute"
+msgstr ""
+
+#: smcstylus-woo-product-tab-manager.php:99
+msgid "SMCstylus WOO Product Tab Manager requires WooCommerce to be installed and activated."
+msgstr ""
