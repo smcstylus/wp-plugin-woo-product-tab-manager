@@ -4,7 +4,7 @@ Tags: woocommerce, product tabs, wpml, templates, conditions
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -39,6 +39,9 @@ Activation creates five starter tabs. Four of them use theme templates and stay 
 Nothing is removed automatically. The two tables `smcstylus_wptm_tabs` and `smcstylus_wptm_tab_translations` and the options `smcstylus_wptm_db_version` and `smcstylus_wptm_seeded` stay in the database.
 
 == Changelog ==
+
+= 1.4.2 =
+* Changed: author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author. No change in behaviour.
 
 = 1.4.1 =
 * Licence changed from MIT to GPLv2 or later, the licence of WordPress. No change in behaviour.

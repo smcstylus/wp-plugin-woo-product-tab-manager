@@ -1,13 +1,13 @@
-# Copyright (C) 2026 Mihai Calin Simion
+# Copyright (C) 2026 Mihai-Călin SIMION
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SMCstylus WOO Product Tab Manager 1.4.1\n"
+"Project-Id-Version: SMCstylus WOO Product Tab Manager 1.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-woo-"
 "product-tab-manager\n"
 "POT-Creation-Date: 2026-11-22T11:00:08+00:00\n"
 "PO-Revision-Date: 2026-11-22T10:50:40+00:00\n"
-"Last-Translator: Mihai Calin Simion <simion.mihai.calin@gmail.com>\n"
+"Last-Translator: Mihai-Călin SIMION <smcstylus@gmail.com>\n"
 "Language-Team: Romanian\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
@@ -39,13 +39,13 @@ msgstr ""
 
 #. Author of the plugin
 #: smcstylus-woo-product-tab-manager.php
-msgid "Mihai Calin Simion"
-msgstr "Mihai Calin Simion"
+msgid "Mihai-Călin SIMION"
+msgstr "Mihai-Călin SIMION"
 
 #. Author URI of the plugin
 #: smcstylus-woo-product-tab-manager.php
-msgid "https://smcstylus.com"
-msgstr "https://smcstylus.com"
+msgid "https://www.smcstylus.com"
+msgstr "https://www.smcstylus.com"
 
 #: admin/class-smcstylus-wptm-admin.php:38
 #: admin/class-smcstylus-wptm-admin.php:39

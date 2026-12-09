@@ -3,13 +3,13 @@
  * Plugin Name:       SMCstylus WOO Product Tab Manager
  * Plugin URI:        https://github.com/smcstylus/wp-plugin-woo-product-tab-manager
  * Description:       Secure, fast and multilingual WooCommerce product tab management for WordPress, with reusable templates and display conditions.
- * Version:           1.4.1
+ * Version:           1.4.2
  * Requires at least: 6.0
  * Tested up to:      7.1
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
- * Author:            Mihai Calin Simion
- * Author URI:        https://smcstylus.com
+ * Author:            Mihai-Călin SIMION
+ * Author URI:        https://www.smcstylus.com
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       smcstylus-wptm
@@ -17,8 +17,8 @@
  *
  * SMCstylus Woo Product Tab Manager – plugin entry point.
  *
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-woo-product-tab-manager
  * @package   smcstylus-wptm
@@ -26,7 +26,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SMCSTYLUS_WPTM_VERSION', '1.4.1' );
+define( 'SMCSTYLUS_WPTM_VERSION', '1.4.2' );
 define( 'SMCSTYLUS_WPTM_DB_VERSION', '1.3.0' );
 define( 'SMCSTYLUS_WPTM_FILE', __FILE__ );
 define( 'SMCSTYLUS_WPTM_DIR', plugin_dir_path( __FILE__ ) );
